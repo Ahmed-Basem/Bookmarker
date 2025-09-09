@@ -1,0 +1,136 @@
+/***** Start Global Style *****/
+h1 {
+  font-family: "Pacifico", cursive;
+}
+
+h2 {
+  font-family: "Righteous", sans-serif;
+}
+
+body {
+  font-family: "PT Sans Caption", sans-serif;
+}
+/***** End Global Style *****/
+
+/***** Start Content Style *****/
+.main {
+  min-height: 100vh;
+  background-color: #f7ecde;
+}
+
+.main .title h1 {
+  font-size: 3.125rem;
+  font-weight: 500;
+  line-height: 3.75rem;
+  position: relative;
+  z-index: 1;
+}
+
+.main .title h1::before {
+  content: "";
+  width: 23.9%;
+  height: 25%;
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  transform: translate(-50%);
+  background-color: #fcc163;
+  z-index: -1;
+  transition: 0.4s ease-in-out;
+}
+
+.main .title h1:hover::before {
+  height: 50%;
+}
+
+.main .content {
+  border-block: dotted black 2px;
+  margin-top: 55px;
+}
+
+.main .content .title-content h2 {
+  color: #3ea55b;
+}
+
+.main .content .title-content h2 span {
+  color: #b2ab49;
+}
+
+.main .content .form {
+  padding-top: 25px;
+  width: 97%;
+  margin: auto;
+}
+
+.main .content .form .form-control {
+  border: 1px solid #ced4da;
+}
+
+.main .content .form .form-control:focus {
+  border-color: #d99c39;
+  box-shadow: 0 0 0 0.25rem #fec26055;
+}
+
+.main .content .form .form-control.is-valid {
+  border-color: rgb(25, 135, 84) !important;
+  box-shadow: 0 0 0 0.25rem #BFD3BB !important;
+}
+
+.main .content .form .form-control.is-invalid {
+    border-color: #dc3545 !important;
+  box-shadow: 0 0 0 0.25rem #F0BEB7 !important;
+}
+
+.main .content .my-btn {
+  background-color: #d1512d;
+}
+
+.main .content .my-btn:hover {
+  background-color: #bb4120;
+  border-color: #a03315;
+}
+
+.main .content .my-btn:active {
+  color: #000;
+  background-color: #f7ecde;
+  border-color: #000;
+}
+
+.main .info {
+  background-color: #fff;
+}
+/***** End Content Style *****/
+
+/***** Start Table Style *****/
+.main .table .my-visit {
+  background-color: #9eb23b;
+  border-color: #9eb23b;
+}
+
+.main .table .my-visit:hover {
+  background-color: #8a9e23;
+  border-color: #6e8018;
+}
+
+.main .table .my-visit:active {
+  color: #000;
+  background-color: #fff;
+  border-color: #000;
+}
+
+.main .table .my-delete {
+  background-color: #eb1d36;
+  border-color: #eb1d36;
+}
+
+.main .table .my-delete:hover {
+  background-color: #d30820;
+  border-color: #ba081d;
+}
+
+.main .table .my-delete:active {
+  color: #000;
+  background-color: #fff;
+  border-color: #000;
+}
+/***** End Table Style *****/
